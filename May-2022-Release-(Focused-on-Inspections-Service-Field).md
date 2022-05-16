@@ -53,7 +53,7 @@ Ahora es posible editar las inspecciones resultas que se encuentran en el tabler
 
 ***
 
-## Crear inspecciones con servicios separados
+## Crear una inspección individualizada por servicio
 
 ### Crear inspección con solo producto
 
