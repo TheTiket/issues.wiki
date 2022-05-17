@@ -31,8 +31,6 @@ Ahora es posible agregar el valor de la factura y el valor unitario en la inspec
 ## Edición de inspecciones en web
 Ahora es posible editar las inspecciones resultas que se encuentran en el tablero web
 
-![edicion 1](https://user-images.githubusercontent.com/32781681/168616237-2e2f6bb8-7937-4f4e-88cd-9274c814d060.gif)
-
 ![edicion 2](https://user-images.githubusercontent.com/32781681/168616267-b16e8cf3-6f3a-4c74-9fa9-8a68992d4723.gif)
 
 ***
